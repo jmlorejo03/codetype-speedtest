@@ -1,0 +1,3 @@
+- Stack: React, TypeScript, Vite, Tailwind CSS.
+- Design: Clean, minimalist, dark-mode-first UI with subtle, crisp animations and high readability. Avoid cluttered layouts or generic templates.
+- Code quality: Keep components modular, maintain strict TypeScript types, and verify every major change by running `npm run build`.
