@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codetype-speedtest.jmlorejo.studio/sitemap.xml
