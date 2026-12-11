@@ -137,7 +137,7 @@ export function VisualKeyboard({
 
   useEffect(() => {
     activeRef.current = isActive
-    if (!isActive) setPressedKeys({})
+    if (!isActive) setPressedKeys(new Set<string>());
   }, [isActive])
 
   useEffect(() => {
